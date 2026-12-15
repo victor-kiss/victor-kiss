@@ -102,7 +102,7 @@
       <h3><a href="https://github.com/victor-kiss/Macintosh-128K-Experience">Macintosh 128k</a></h3>
       <p><b>Engenharia Reversa de Interface & Sistemas</b></p>
       <p>
-        Reconstrução fiel ("Pixel Perfect") da arquitetura visual e de interação do System 1 (1984), utilizando gerenciamento de estado determinístico para emular janelas, sistema de arquivos e eventos clássicos na web.
+        Reconstrução fiel ("Pixel Perfect") da arquitetura visual e de interação do System 1 (1984), utilizando gerenciamento de estado para emular janelas, sistema de arquivos e eventos clássicos na web.
       </p>
       <p><code>Next.js</code> • <code>TypeScript</code> • <code>State Machines</code> • <code>Tailwind CSS</code></p>
     </td>
