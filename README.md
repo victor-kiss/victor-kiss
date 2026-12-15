@@ -84,7 +84,7 @@
       <h3><a href="https://github.com/smdu-sp/extensao">UrbSync (SMUL / SP)</a></h3>
       <p><b>Automação Governamental & Orquestração</b></p>
       <p>
-        Motor de integração e extração estruturada para os ecossistemas SEI e Aprova Digital. Centraliza fluxos administrativos complexos com isolamento rigoroso de sessão, publicado oficialmente na Chrome Web Store pela SMUL.
+        Motor de integração e extração estruturada para os ecossistemas SEI e Aprova Digital. Centraliza fluxos administrativos complexos com isolamento rigoroso de sessão, publicado oficialmente na Chrome Web Store.
       </p>
       <p><code>TypeScript/JS</code> • <code>Chrome Extension API</code> • <code>Engenharia Reversa</code></p>
     </td>
